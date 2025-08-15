@@ -1,0 +1,7 @@
+# Iniciando a variável
+contador = 1
+
+# Laço while para imprimir os números de 1 a 5
+while contador <= 5:
+    print(contador)
+    contador += 1  # Incrementa 1 ao contador
